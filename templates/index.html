@@ -390,6 +390,10 @@ html.profile-open { overflow: hidden; }
 .gallery-extra { display: none; }
 .gallery-extra.is-visible { display: block; }
 .gallery-more { display: flex; justify-content: center; margin-top: 44px; }
+.gallery-group-title { margin: 0; padding-left: 16px; border-left: 4px solid var(--red); font: 700 clamp(20px, 2.2vw, 30px)/1.2 var(--sans); letter-spacing: -.01em; color: var(--navy); }
+.gallery-group .gallery-grid { margin-top: 30px; }
+.section-heading + .gallery-group { margin-top: 54px; }
+.gallery-group + .gallery-group { margin-top: 84px; }
 
 /* ---- Sponsors & Partners ---- */
 .sponsors-section { --sponsor-bg: var(--navy-fill); background: var(--sponsor-bg); }
@@ -1408,59 +1412,224 @@ html.profile-open { overflow: hidden; }
             <div class="section-kicker-title">Gallery</div>
             <h2>A forum built around people, place and possibility.</h2>
           </div>
-          <div class="gallery-grid">
-            <figure class="gallery-item reveal">
-              <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.37 PM (1).jpeg" alt="The forum venue" loading="lazy"></div>
-              <figcaption><span class="gallery-caption-text">UK–Nepal Business Forum 2025 taking place at the main conference venue in Kathmandu</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
-            </figure>
-            <figure class="gallery-item reveal">
-              <div class="gallery-frame"><img src="static/img/about_image.jpeg" alt="The forum venue" loading="lazy"></div>
-              <figcaption><span class="gallery-caption-text">Keynote Address at the UK–Nepal Business Forum 2025</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
-            </figure>
-            <figure class="gallery-item reveal">
-              <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.38 PM (2).jpeg" alt="Delegates on stage" loading="lazy"></div>
-              <figcaption><span class="gallery-caption-text">UK and Nepal business leaders and delegates gathered together during the Business Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
-            </figure>
-            <figure class="gallery-item reveal">
-              <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.39 PM.jpeg" alt="The forum floor" loading="lazy"></div>
-              <figcaption><span class="gallery-caption-text">Business leaders and delegates taking part in a panel discussion during the UK–Nepal Business Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
-            </figure>
-            <figure class="gallery-item reveal">
-              <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.40 PM.jpeg" alt="Fireside conversation" loading="lazy"></div>
-              <figcaption><span class="gallery-caption-text">High-level speakers sharing their views during an engaging business and economic discussion</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
-            </figure>
-            <figure class="gallery-item reveal">
-              <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.41 PM (1).jpeg" alt="Partnership in action" loading="lazy"></div>
-              <figcaption><span class="gallery-caption-text">Delegates and business representatives connecting and building relationships throughout the UK–Nepal Business Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
-            </figure>
-            <figure class="gallery-item reveal">
-              <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.38 PM (1).jpeg" alt="Panel discussion at the forum" loading="lazy"></div>
-              <figcaption><span class="gallery-caption-text">Panel Discussion at the UK–Nepal Business Forum 2025</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
-            </figure>
-            <figure class="gallery-item reveal">
-              <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.38 PM.jpeg" alt="Group photograph on stage" loading="lazy"></div>
-              <figcaption><span class="gallery-caption-text">UK–Nepal Business Forum 2025 Group Photograph</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
-            </figure>
-            <figure class="gallery-item gallery-extra reveal">
-              <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.40 PM (1).jpeg" alt="Opening remarks at the podium" loading="lazy"></div>
-              <figcaption><span class="gallery-caption-text">NBCCI Remarks at the UK–Nepal Business Forum 2025</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
-            </figure>
-            <figure class="gallery-item gallery-extra reveal">
-              <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.41 PM.jpeg" alt="Sector dialogue panel" loading="lazy"></div>
-              <figcaption><span class="gallery-caption-text">Industry Leaders Discuss Key Sectors at the Business Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
-            </figure>
-            <figure class="gallery-item gallery-extra reveal">
-              <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.42 PM.jpeg" alt="Expert panel discussion" loading="lazy"></div>
-              <figcaption><span class="gallery-caption-text">Experts Share Insights on UK–Nepal Business Opportunities</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
-            </figure>
-            <figure class="gallery-item gallery-extra reveal">
-              <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.22.02 PM.jpeg" alt="Panel on Nepal market opportunities" loading="lazy"></div>
-              <figcaption><span class="gallery-caption-text">Exploring Market Opportunities for UK Businesses in Nepal</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
-            </figure>
+          <div class="gallery-group">
+            <h3 class="gallery-group-title reveal">Pre-Event Dinner Reception marking UK–Nepal Business Forum 2026</h3>
+            <div class="gallery-grid">
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.37 PM (1).jpeg" alt="The forum venue" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">UK–Nepal Business Forum 2025 taking place at the main conference venue in Kathmandu</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/about_image.jpeg" alt="The forum venue" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Keynote Address at the UK–Nepal Business Forum 2025</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.38 PM (2).jpeg" alt="Delegates on stage" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">UK and Nepal business leaders and delegates gathered together during the Business Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.39 PM.jpeg" alt="The forum floor" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Business leaders and delegates taking part in a panel discussion during the UK–Nepal Business Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.40 PM.jpeg" alt="Fireside conversation" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">High-level speakers sharing their views during an engaging business and economic discussion</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.41 PM (1).jpeg" alt="Partnership in action" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Delegates and business representatives connecting and building relationships throughout the UK–Nepal Business Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.38 PM (1).jpeg" alt="Panel discussion at the forum" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Panel Discussion at the UK–Nepal Business Forum 2025</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.38 PM.jpeg" alt="Group photograph on stage" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">UK–Nepal Business Forum 2025 Group Photograph</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.40 PM (1).jpeg" alt="Opening remarks at the podium" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">NBCCI Remarks at the UK–Nepal Business Forum 2025</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.41 PM.jpeg" alt="Sector dialogue panel" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Industry Leaders Discuss Key Sectors at the Business Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.21.42 PM.jpeg" alt="Expert panel discussion" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Experts Share Insights on UK–Nepal Business Opportunities</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/WhatsApp Image 2026-09-13 at 3.22.02 PM.jpeg" alt="Panel on Nepal market opportunities" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Exploring Market Opportunities for UK Businesses in Nepal</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
 
+            </div>
+            <div class="gallery-more">
+              <button class="button button-secondary" type="button" data-gallery-toggle aria-expanded="false">View more <span>↓</span></button>
+            </div>
           </div>
-          <div class="gallery-more">
-            <button class="button button-secondary" type="button" data-gallery-toggle aria-expanded="false">View more <span>↓</span></button>
+          <div class="gallery-group">
+            <h3 class="gallery-group-title reveal">UK–Nepal Business Forum 2026</h3>
+            <div class="gallery-grid">
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6334.webp" alt="Welcome remarks at the UK–Nepal Business Forum 2026" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">UK–Nepal Business Forum 2026</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6420.webp" alt="Welcome remarks at the UK–Nepal Business Forum 2026" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Welcome remarks at the UK–Nepal Business Forum 2026</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6438.webp" alt="A UK speaker addressing delegates from the UK Government podium" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">A UK speaker addressing delegates from the UK Government podium</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6498.webp" alt="Keynote remarks during the opening session" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Keynote remarks during the opening session</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6538.webp" alt="Dr. Renu Raj addressing delegates at the Forum" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Dr. Renu Raj addressing delegates at the Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6542.webp" alt="Remarks from a UK trade representative at the Forum" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Remarks from a UK trade representative at the Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6606.webp" alt="Address by Hon. Minister Deepak Kumar Sah" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Address by Hon. Minister Deepak Kumar Sah</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6613.webp" alt="Hon. Minister Deepak Kumar Sah receiving a memento of appreciation" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Hon. Minister Deepak Kumar Sah receiving a memento of appreciation</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6630.webp" alt="Speaker addressing the Forum beneath the GREAT campaign backdrop" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Speaker addressing the Forum beneath the GREAT campaign backdrop</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6642.webp" alt="Signing ceremony between partner organisations at the Forum" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Signing ceremony between partner organisations at the Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6659.webp" alt="Exchange of signed documents on stage" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Exchange of signed documents on stage</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6668.webp" alt="Dignitaries on stage in front of the GREAT backdrop" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Dignitaries on stage in front of the GREAT backdrop</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6703.webp" alt="Panel discussion: Strengthening UK–Nepal Economic Partnerships" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Panel discussion: Strengthening UK–Nepal Economic Partnerships</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6745.webp" alt="Panellists with mementos after the Economic Partnerships session" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Panellists with mementos after the Economic Partnerships session</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6757.webp" alt="Panel discussion: Building Global Talent" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Panel discussion: Building Global Talent</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6791.webp" alt="Panellists with mementos after the Building Global Talent session" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Panellists with mementos after the Building Global Talent session</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6793.webp" alt="Group photograph of speakers and organisers at the Forum" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Group photograph of speakers and organisers at the Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6802.webp" alt="Handing over of a signed document on stage" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Handing over of a signed document on stage</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6846.webp" alt="Panel discussion: Powering Nepal’s Energy Future" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Panel discussion: Powering Nepal’s Energy Future</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6899.webp" alt="Panellists with mementos after the Energy Future session" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Panellists with mementos after the Energy Future session</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6907.webp" alt="Panel discussion: Accelerating Nepal’s Digital Economy" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Panel discussion: Accelerating Nepal’s Digital Economy</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6974.webp" alt="Remarks from NBCCI President Dr. Roshan Rathi" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Remarks from NBCCI President Dr. Roshan Rathi</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-6985.webp" alt="A speaker addressing delegates at the Forum" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">A speaker addressing delegates at the Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7005.webp" alt="A speaker sharing views from the podium" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">A speaker sharing views from the podium</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7016.webp" alt="A speaker addressing the audience at the Forum" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">A speaker addressing the audience at the Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7025.webp" alt="Memento presented to a speaker at the Forum" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Memento presented to a speaker at the Forum</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7057.webp" alt="Appreciation ceremony: memento presented to a supporting partner" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Appreciation ceremony: memento presented to a supporting partner</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7060.webp" alt="Appreciation ceremony: memento presented to a supporting partner" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Appreciation ceremony: memento presented to a supporting partner</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7061.webp" alt="Appreciation ceremony: memento presented to a supporting partner" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Appreciation ceremony: memento presented to a supporting partner</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7065.webp" alt="Appreciation ceremony: memento presented to a supporting partner" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Appreciation ceremony: memento presented to a supporting partner</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7067.webp" alt="Appreciation ceremony: memento presented to a supporting partner" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Appreciation ceremony: memento presented to a supporting partner</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7069.webp" alt="Appreciation ceremony: memento presented to a supporting partner" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Appreciation ceremony: memento presented to a supporting partner</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7071.webp" alt="Appreciation ceremony: memento presented to a supporting partner" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Appreciation ceremony: memento presented to a supporting partner</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7074.webp" alt="Appreciation ceremony: memento presented to a supporting partner" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Appreciation ceremony: memento presented to a supporting partner</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7077.webp" alt="Delegates and guests gathered in the Forum hall" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Delegates and guests gathered in the Forum hall</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7078.webp" alt="Dignitaries exchanging mementos on stage" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Dignitaries exchanging mementos on stage</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7110.webp" alt="Group photograph of organisers and guests" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Group photograph of organisers and guests</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/dsc-7115.webp" alt="Group photograph on stage at the UK–Nepal Business Forum 2026" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Group photograph on stage at the UK–Nepal Business Forum 2026</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
+              
+            </div>
+            <div class="gallery-more">
+              <button class="button button-secondary" type="button" data-gallery-toggle aria-expanded="false">View more <span>↓</span></button>
+            </div>
           </div>
         </div>
       </section>
@@ -1828,21 +1997,18 @@ document.querySelectorAll('section[id]').forEach(s=>{
 });
 
 /* Gallery */
-const galleryBtn=document.querySelector('[data-gallery-toggle]');
-
-if(galleryBtn){
-  galleryBtn.onclick=()=>{
-    const open=galleryBtn.getAttribute('aria-expanded')==='true';
-
-    document.querySelectorAll('.gallery-extra')
+document.querySelectorAll('[data-gallery-toggle]').forEach(btn=>{
+  btn.onclick=()=>{
+    const group=btn.closest('.gallery-group');
+    const open=btn.getAttribute('aria-expanded')==='true';
+    group.querySelectorAll('.gallery-extra')
       .forEach(e=>e.classList.toggle('is-visible',!open));
-
-    galleryBtn.setAttribute('aria-expanded',!open);
-    galleryBtn.innerHTML=open
+    btn.setAttribute('aria-expanded',!open);
+    btn.innerHTML=open
       ?'View more <span>↓</span>'
       :'View less <span>↑</span>';
   };
-}
+});
 
 /* Contact form -> EmailJS */
 const form=document.querySelector('.contact-form');
