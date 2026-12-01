@@ -390,7 +390,8 @@ html.profile-open { overflow: hidden; }
 .gallery-extra { display: none; }
 .gallery-extra.is-visible { display: block; }
 .gallery-more { display: flex; justify-content: center; margin-top: 44px; }
-.gallery-group-title { margin: 0; padding-left: 16px; border-left: 4px solid var(--red); font: 700 clamp(20px, 2.2vw, 30px)/1.2 var(--sans); letter-spacing: -.01em; color: var(--navy); }
+.gallery-group-title { margin: 0 auto; max-width: 900px; padding: 0; text-align: center; font: 700 clamp(20px, 2.2vw, 30px)/1.25 var(--sans); letter-spacing: -.01em; color: var(--navy); }
+.gallery-group-title::after { content: ''; display: block; width: 56px; height: 4px; margin: 14px auto 0; border-radius: 2px; background: var(--red); }
 .gallery-group .gallery-grid { margin-top: 30px; }
 .section-heading + .gallery-group { margin-top: 54px; }
 .gallery-group + .gallery-group { margin-top: 84px; }
@@ -1476,7 +1477,6 @@ html.profile-open { overflow: hidden; }
                 <div class="gallery-frame"><img src="static/img/forum2026/dsc-6334.webp" alt="Welcome remarks at the UK–Nepal Business Forum 2026" loading="lazy"></div>
                 <figcaption><span class="gallery-caption-text">UK–Nepal Business Forum 2026</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
               </figure>
-              
               <figure class="gallery-item reveal">
                 <div class="gallery-frame"><img src="static/img/forum2026/dsc-6420.webp" alt="Welcome remarks at the UK–Nepal Business Forum 2026" loading="lazy"></div>
                 <figcaption><span class="gallery-caption-text">Welcome remarks at the UK–Nepal Business Forum 2026</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
@@ -1625,7 +1625,10 @@ html.profile-open { overflow: hidden; }
                 <div class="gallery-frame"><img src="static/img/forum2026/dsc-7115.webp" alt="Group photograph on stage at the UK–Nepal Business Forum 2026" loading="lazy"></div>
                 <figcaption><span class="gallery-caption-text">Group photograph on stage at the UK–Nepal Business Forum 2026</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
               </figure>
-              
+              <figure class="gallery-item gallery-extra reveal">
+                <div class="gallery-frame"><img src="static/img/forum2026/great.webp" alt="Organisers and guests in front of the GREAT backdrop" loading="lazy"></div>
+                <figcaption><span class="gallery-caption-text">Organisers and guests in front of the GREAT backdrop</span><span class="gallery-caption-arrow" aria-hidden="true">&#8599;</span></figcaption>
+              </figure>
             </div>
             <div class="gallery-more">
               <button class="button button-secondary" type="button" data-gallery-toggle aria-expanded="false">View more <span>↓</span></button>
